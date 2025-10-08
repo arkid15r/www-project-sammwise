@@ -1,0 +1,20 @@
+audience:
+  - breaker
+  - builder
+leaders:
+  - name: John DiLeo
+    email: john.dileo@owasp.org
+    github: johndileo
+level: 2
+name: OWASP SAMMwise
+pitch: A very brief, one-line description of your project
+repositories:
+  - name: www-project-sammwise
+    url: https://github.com/OWASP/www-project-sammwise
+    description: OWASP Foundation web repository
+tags:
+  - example-tag
+  - custom-tag-1
+  - custom-tag-2
+type: code
+website: https://owasp.org/www-project-sammwise
